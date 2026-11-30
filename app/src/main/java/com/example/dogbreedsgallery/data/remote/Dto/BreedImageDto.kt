@@ -1,2 +1,8 @@
-package com.example.dogbreedsgallery.data.remote.Dto
+package com.example.dogbreedsgallery.data.remote.dto
 
+data class BreedImageDto(
+    val id: String,
+    val url: String,
+    val width: Int? = null,
+    val height: Int? = null
+)
